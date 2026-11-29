@@ -23,7 +23,6 @@ class AcademyController extends Controller
     {
         //Valido los datos que llegan en la petición 
         $data = $request->validate([
-            'user_id' => 'required|exists:users,id',
             'name' => 'required|string|max:255',
             'description' => 'nullable|string',
             'address' => 'required|string|max:255',
